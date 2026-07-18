@@ -1,2 +1,2 @@
-# CSE-
+# CSE
 Department of B.TECH
